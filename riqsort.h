@@ -39,9 +39,8 @@ int riqsort(int *arr, size_t len) {
         return 0;
     }
 
-    size_t small_ptr; size_t big_ptr; size_t ptr;
+    size_t small_ptr; size_t big_ptr;
     int v = arr[0];
-    ptr = 0;
     small_ptr = 0;
     big_ptr = len - 1;
 
